@@ -1,0 +1,38 @@
+name: Update Portland ME weather
+
+on:
+  schedule:
+    # UTC. The digest reads the file around 12:15 UTC, so run twice beforehand in case one is delayed.
+    - cron: "17 10 * * *"
+    - cron: "43 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-weather
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Fetch NWS forecast
+        run: node update-weather.mjs
+
+      - name: Commit updated file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/portland-me-weather.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update Portland ME weather $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
