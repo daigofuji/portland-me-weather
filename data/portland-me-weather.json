@@ -69,7 +69,7 @@
   "periods": [
     {
       "name": "Today",
-      "startTime": "2026-12-18T07:00:00-05:00",
+      "startTime": "2026-12-18T06:00:00-05:00",
       "isDaytime": true,
       "temperature": 42,
       "shortForecast": "Mostly Sunny"
