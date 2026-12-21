@@ -1,11 +1,11 @@
 {
-  "nws_update_time": "2026-12-21T17:16:39+00:00",
-  "week_ahead_line": "Week ahead: Mon slight chance rain and snow 38/28 · Tue sunny 38/28 · Wed mostly cloudy 48/46 · Thu light rain 57/42 · Fri light rain 48/29 · Sat sunny 43/30 · Sun partly sunny 45/32",
+  "nws_update_time": "2026-12-21T19:26:10+00:00",
+  "week_ahead_line": "Week ahead: Mon slight chance light snow 38/28 · Tue sunny 39/29 · Wed mostly cloudy 48/46 · Thu rain 56/46 · Fri light rain 48/30 · Sat sunny 44/35 · Sun partly sunny 45/38",
   "days": [
     {
       "date": "2026-12-21",
       "weekday": "Mon",
-      "conditions": "slight chance rain and snow",
+      "conditions": "slight chance light snow",
       "high": 38,
       "low": 28,
       "tonight_only": false,
@@ -15,8 +15,8 @@
       "date": "2026-12-22",
       "weekday": "Tue",
       "conditions": "sunny",
-      "high": 38,
-      "low": 28,
+      "high": 39,
+      "low": 29,
       "tonight_only": false,
       "hazards": []
     },
@@ -32,9 +32,9 @@
     {
       "date": "2026-12-24",
       "weekday": "Thu",
-      "conditions": "light rain",
-      "high": 57,
-      "low": 42,
+      "conditions": "rain",
+      "high": 56,
+      "low": 46,
       "tonight_only": false,
       "hazards": []
     },
@@ -43,7 +43,7 @@
       "weekday": "Fri",
       "conditions": "light rain",
       "high": 48,
-      "low": 29,
+      "low": 30,
       "tonight_only": false,
       "hazards": []
     },
@@ -51,8 +51,8 @@
       "date": "2026-12-26",
       "weekday": "Sat",
       "conditions": "sunny",
-      "high": 43,
-      "low": 30,
+      "high": 44,
+      "low": 35,
       "tonight_only": false,
       "hazards": []
     },
@@ -61,7 +61,7 @@
       "weekday": "Sun",
       "conditions": "partly sunny",
       "high": 45,
-      "low": 32,
+      "low": 38,
       "tonight_only": false,
       "hazards": []
     }
@@ -69,10 +69,10 @@
   "periods": [
     {
       "name": "This Afternoon",
-      "startTime": "2026-12-21T13:00:00-05:00",
+      "startTime": "2026-12-21T14:00:00-05:00",
       "isDaytime": true,
       "temperature": 38,
-      "shortForecast": "Slight Chance Rain And Snow"
+      "shortForecast": "Slight Chance Light Snow"
     },
     {
       "name": "Tonight",
@@ -85,14 +85,14 @@
       "name": "Tuesday",
       "startTime": "2026-12-22T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 39,
       "shortForecast": "Sunny"
     },
     {
       "name": "Tuesday Night",
       "startTime": "2026-12-22T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 29,
       "shortForecast": "Mostly Cloudy"
     },
     {
@@ -107,21 +107,21 @@
       "startTime": "2026-12-23T18:00:00-05:00",
       "isDaytime": false,
       "temperature": 46,
-      "shortForecast": "Light Rain"
+      "shortForecast": "Light Rain Likely"
     },
     {
       "name": "Thursday",
       "startTime": "2026-12-24T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 57,
-      "shortForecast": "Light Rain"
+      "temperature": 56,
+      "shortForecast": "Rain"
     },
     {
       "name": "Thursday Night",
       "startTime": "2026-12-24T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 42,
-      "shortForecast": "Light Rain"
+      "temperature": 46,
+      "shortForecast": "Rain"
     },
     {
       "name": "Christmas Day",
@@ -134,21 +134,21 @@
       "name": "Friday Night",
       "startTime": "2026-12-25T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 30,
       "shortForecast": "Partly Cloudy"
     },
     {
       "name": "Saturday",
       "startTime": "2026-12-26T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 43,
+      "temperature": 44,
       "shortForecast": "Sunny"
     },
     {
       "name": "Saturday Night",
       "startTime": "2026-12-26T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 30,
+      "temperature": 35,
       "shortForecast": "Partly Cloudy"
     },
     {
@@ -162,7 +162,7 @@
       "name": "Sunday Night",
       "startTime": "2026-12-27T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 38,
       "shortForecast": "Chance Light Rain"
     }
   ]
