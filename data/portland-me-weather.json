@@ -72,8 +72,8 @@
   ],
   "periods": [
     {
-      "name": "Today",
-      "startTime": "2026-12-22T09:00:00-05:00",
+      "name": "This Afternoon",
+      "startTime": "2026-12-22T13:00:00-05:00",
       "isDaytime": true,
       "temperature": 39,
       "shortForecast": "Mostly Sunny"
