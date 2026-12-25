@@ -1,6 +1,6 @@
 {
   "nws_update_time": "2026-12-25T11:37:11+00:00",
-  "week_ahead_line": "Week ahead: Fri light rain 51/30 (Flood Warning, Flood Watch, Coastal Flood Advisory) · Sat sunny 43/33 · Sun mostly cloudy 45/40 · Mon light rain 48/32 · Tue mostly sunny 40/24 · Wed partly sunny 34/20 · Thu sunny 33/19",
+  "week_ahead_line": "Week ahead: Fri light rain 51/30 (Flood Watch, Coastal Flood Advisory) · Sat sunny 43/33 · Sun mostly cloudy 45/40 · Mon light rain 48/32 · Tue mostly sunny 40/24 · Wed partly sunny 34/20 · Thu sunny 33/19",
   "days": [
     {
       "date": "2026-12-25",
@@ -10,7 +10,6 @@
       "low": 30,
       "tonight_only": false,
       "hazards": [
-        "Flood Warning",
         "Flood Watch",
         "Coastal Flood Advisory"
       ]
@@ -73,7 +72,7 @@
   "periods": [
     {
       "name": "Christmas Day",
-      "startTime": "2026-12-25T09:00:00-05:00",
+      "startTime": "2026-12-25T07:00:00-05:00",
       "isDaytime": true,
       "temperature": 51,
       "shortForecast": "Light Rain"
