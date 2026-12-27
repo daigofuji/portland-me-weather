@@ -75,7 +75,7 @@
   "periods": [
     {
       "name": "Today",
-      "startTime": "2026-12-27T06:00:00-05:00",
+      "startTime": "2026-12-27T07:00:00-05:00",
       "isDaytime": true,
       "temperature": 44,
       "shortForecast": "Mostly Cloudy"
