@@ -1,22 +1,13 @@
 {
-  "nws_update_time": "2026-12-26T11:29:53+00:00",
-  "week_ahead_line": "Week ahead: Sat mostly sunny 43/33 · Sun mostly cloudy 44/37 · Mon rain 47/38 · Tue chance light rain then mostly sunny 43/25 · Wed slight chance light snow then partly sunny 35/20 · Thu sunny 33/19 · Fri mostly sunny 34/20",
+  "nws_update_time": "2026-12-27T11:11:01+00:00",
+  "week_ahead_line": "Week ahead: Sun mostly cloudy 44/36 · Mon rain 46/39 (Flood Watch, High Wind Watch) · Tue rain 45/29 (Flood Watch, High Wind Watch) · Wed partly sunny 37/21 · Thu sunny 36/21 · Fri mostly sunny 35/20 · Sat mostly sunny 35/20",
   "days": [
-    {
-      "date": "2026-12-26",
-      "weekday": "Sat",
-      "conditions": "mostly sunny",
-      "high": 43,
-      "low": 33,
-      "tonight_only": false,
-      "hazards": []
-    },
     {
       "date": "2026-12-27",
       "weekday": "Sun",
       "conditions": "mostly cloudy",
       "high": 44,
-      "low": 37,
+      "low": 36,
       "tonight_only": false,
       "hazards": []
     },
@@ -24,26 +15,32 @@
       "date": "2026-12-28",
       "weekday": "Mon",
       "conditions": "rain",
-      "high": 47,
-      "low": 38,
+      "high": 46,
+      "low": 39,
       "tonight_only": false,
-      "hazards": []
+      "hazards": [
+        "Flood Watch",
+        "High Wind Watch"
+      ]
     },
     {
       "date": "2026-12-29",
       "weekday": "Tue",
-      "conditions": "chance light rain then mostly sunny",
-      "high": 43,
-      "low": 25,
+      "conditions": "rain",
+      "high": 45,
+      "low": 29,
       "tonight_only": false,
-      "hazards": []
+      "hazards": [
+        "Flood Watch",
+        "High Wind Watch"
+      ]
     },
     {
       "date": "2026-12-30",
       "weekday": "Wed",
-      "conditions": "slight chance light snow then partly sunny",
-      "high": 35,
-      "low": 20,
+      "conditions": "partly sunny",
+      "high": 37,
+      "low": 21,
       "tonight_only": false,
       "hazards": []
     },
@@ -51,8 +48,8 @@
       "date": "2026-12-31",
       "weekday": "Thu",
       "conditions": "sunny",
-      "high": 33,
-      "low": 19,
+      "high": 36,
+      "low": 21,
       "tonight_only": false,
       "hazards": []
     },
@@ -60,7 +57,16 @@
       "date": "2027-01-01",
       "weekday": "Fri",
       "conditions": "mostly sunny",
-      "high": 34,
+      "high": 35,
+      "low": 20,
+      "tonight_only": false,
+      "hazards": []
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "Sat",
+      "conditions": "mostly sunny",
+      "high": 35,
       "low": 20,
       "tonight_only": false,
       "hazards": []
@@ -69,98 +75,98 @@
   "periods": [
     {
       "name": "Today",
-      "startTime": "2026-12-26T09:00:00-05:00",
-      "isDaytime": true,
-      "temperature": 43,
-      "shortForecast": "Mostly Sunny"
-    },
-    {
-      "name": "Tonight",
-      "startTime": "2026-12-26T18:00:00-05:00",
-      "isDaytime": false,
-      "temperature": 33,
-      "shortForecast": "Partly Cloudy"
-    },
-    {
-      "name": "Sunday",
       "startTime": "2026-12-27T06:00:00-05:00",
       "isDaytime": true,
       "temperature": 44,
       "shortForecast": "Mostly Cloudy"
     },
     {
-      "name": "Sunday Night",
+      "name": "Tonight",
       "startTime": "2026-12-27T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 37,
-      "shortForecast": "Cloudy then Light Rain Likely"
+      "temperature": 36,
+      "shortForecast": "Cloudy then Slight Chance Light Rain"
     },
     {
       "name": "Monday",
       "startTime": "2026-12-28T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 47,
+      "temperature": 46,
       "shortForecast": "Rain"
     },
     {
       "name": "Monday Night",
       "startTime": "2026-12-28T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 38,
-      "shortForecast": "Rain"
+      "temperature": 39,
+      "shortForecast": "Heavy Rain"
     },
     {
       "name": "Tuesday",
       "startTime": "2026-12-29T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 43,
-      "shortForecast": "Chance Light Rain then Mostly Sunny"
+      "temperature": 45,
+      "shortForecast": "Rain"
     },
     {
       "name": "Tuesday Night",
       "startTime": "2026-12-29T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 29,
       "shortForecast": "Partly Cloudy"
     },
     {
       "name": "Wednesday",
       "startTime": "2026-12-30T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 35,
-      "shortForecast": "Slight Chance Light Snow then Partly Sunny"
+      "temperature": 37,
+      "shortForecast": "Partly Sunny"
     },
     {
       "name": "Wednesday Night",
       "startTime": "2026-12-30T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 20,
+      "temperature": 21,
       "shortForecast": "Partly Cloudy"
     },
     {
       "name": "Thursday",
       "startTime": "2026-12-31T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 36,
       "shortForecast": "Sunny"
     },
     {
       "name": "Thursday Night",
       "startTime": "2026-12-31T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 19,
+      "temperature": 21,
       "shortForecast": "Mostly Clear"
     },
     {
       "name": "New Year's Day",
       "startTime": "2027-01-01T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 35,
       "shortForecast": "Mostly Sunny"
     },
     {
       "name": "Friday Night",
       "startTime": "2027-01-01T18:00:00-05:00",
+      "isDaytime": false,
+      "temperature": 20,
+      "shortForecast": "Partly Cloudy"
+    },
+    {
+      "name": "Saturday",
+      "startTime": "2027-01-02T06:00:00-05:00",
+      "isDaytime": true,
+      "temperature": 35,
+      "shortForecast": "Mostly Sunny"
+    },
+    {
+      "name": "Saturday Night",
+      "startTime": "2027-01-02T18:00:00-05:00",
       "isDaytime": false,
       "temperature": 20,
       "shortForecast": "Partly Cloudy"
