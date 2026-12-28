@@ -3,7 +3,7 @@
 Daily NWS forecast for Portland, Maine (not Oregon), saved as JSON.
 
 - Source: [api.weather.gov](https://www.weather.gov/documentation/services-web-api), the official NWS API behind forecast.weather.gov
-- Schedule: GitHub Actions, 10:17 and 11:43 UTC daily, plus a manual "Run workflow" button
+- Schedule: GitHub Actions, 22:23, 00:23, 03:23 and 06:23 UTC daily (GitHub often starts these hours late), plus a manual "Run workflow" button
 - Output: [`data/portland-me-weather.json`](data/portland-me-weather.json)
 
 Read it from:

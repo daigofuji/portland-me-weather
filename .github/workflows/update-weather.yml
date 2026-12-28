@@ -2,9 +2,9 @@ name: Update Portland ME weather
 
 on:
   schedule:
-    # UTC. The digest reads the file around 12:15 UTC, so run twice beforehand in case one is delayed.
-    - cron: "17 10 * * *"
-    - cron: "43 11 * * *"
+    # UTC. GitHub has started scheduled runs 4 to 10.5 hours late, so start the evening before.
+    # Goal: file ready by 7 am Portland time (11:00 UTC in summer, 12:00 in winter).
+    - cron: "23 22,0,3,6 * * *"
   workflow_dispatch:
 
 permissions:
