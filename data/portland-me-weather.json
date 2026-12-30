@@ -1,25 +1,22 @@
 {
-  "nws_update_time": "2026-12-29T06:14:47+00:00",
-  "week_ahead_line": "Week ahead: Tue light rain then cloudy 47/32 (Coastal Flood Advisory, Flood Watch) · Wed rain and snow likely 38/25 · Thu mostly sunny 38/21 · Fri mostly sunny 39/21 · Sat partly sunny 35/19 · Sun mostly sunny 34/19 · Mon mostly sunny 36",
+  "nws_update_time": "2026-12-30T00:06:36+00:00",
+  "week_ahead_line": "Week ahead: Tue tonight mostly cloudy 31 · Wed chance light snow 37/24 · Thu mostly sunny 38/24 · Fri mostly sunny 39/22 · Sat slight chance light snow 35/19 · Sun mostly sunny 34/18 · Mon sunny 34/20",
   "days": [
     {
       "date": "2026-12-29",
       "weekday": "Tue",
-      "conditions": "light rain then cloudy",
-      "high": 47,
-      "low": 32,
-      "tonight_only": false,
-      "hazards": [
-        "Coastal Flood Advisory",
-        "Flood Watch"
-      ]
+      "conditions": "mostly cloudy",
+      "high": null,
+      "low": 31,
+      "tonight_only": true,
+      "hazards": []
     },
     {
       "date": "2026-12-30",
       "weekday": "Wed",
-      "conditions": "rain and snow likely",
-      "high": 38,
-      "low": 25,
+      "conditions": "chance light snow",
+      "high": 37,
+      "low": 24,
       "tonight_only": false,
       "hazards": []
     },
@@ -28,7 +25,7 @@
       "weekday": "Thu",
       "conditions": "mostly sunny",
       "high": 38,
-      "low": 21,
+      "low": 24,
       "tonight_only": false,
       "hazards": []
     },
@@ -37,14 +34,14 @@
       "weekday": "Fri",
       "conditions": "mostly sunny",
       "high": 39,
-      "low": 21,
+      "low": 22,
       "tonight_only": false,
       "hazards": []
     },
     {
       "date": "2027-01-02",
       "weekday": "Sat",
-      "conditions": "partly sunny",
+      "conditions": "slight chance light snow",
       "high": 35,
       "low": 19,
       "tonight_only": false,
@@ -55,54 +52,40 @@
       "weekday": "Sun",
       "conditions": "mostly sunny",
       "high": 34,
-      "low": 19,
+      "low": 18,
       "tonight_only": false,
       "hazards": []
     },
     {
       "date": "2027-01-04",
       "weekday": "Mon",
-      "conditions": "mostly sunny",
-      "high": 36,
-      "low": null,
+      "conditions": "sunny",
+      "high": 34,
+      "low": 20,
       "tonight_only": false,
       "hazards": []
     }
   ],
   "periods": [
     {
-      "name": "Overnight",
-      "startTime": "2026-12-29T01:00:00-05:00",
+      "name": "Tonight",
+      "startTime": "2026-12-29T20:00:00-05:00",
       "isDaytime": false,
-      "temperature": 40,
-      "shortForecast": "Light Rain"
-    },
-    {
-      "name": "Tuesday",
-      "startTime": "2026-12-29T06:00:00-05:00",
-      "isDaytime": true,
-      "temperature": 47,
-      "shortForecast": "Light Rain then Cloudy"
-    },
-    {
-      "name": "Tuesday Night",
-      "startTime": "2026-12-29T18:00:00-05:00",
-      "isDaytime": false,
-      "temperature": 32,
+      "temperature": 31,
       "shortForecast": "Mostly Cloudy"
     },
     {
       "name": "Wednesday",
       "startTime": "2026-12-30T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 38,
-      "shortForecast": "Rain And Snow Likely"
+      "temperature": 37,
+      "shortForecast": "Chance Light Snow"
     },
     {
       "name": "Wednesday Night",
       "startTime": "2026-12-30T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 24,
       "shortForecast": "Partly Cloudy"
     },
     {
@@ -116,7 +99,7 @@
       "name": "Thursday Night",
       "startTime": "2026-12-31T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 21,
+      "temperature": 24,
       "shortForecast": "Partly Cloudy"
     },
     {
@@ -130,7 +113,7 @@
       "name": "Friday Night",
       "startTime": "2027-01-01T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 21,
+      "temperature": 22,
       "shortForecast": "Mostly Cloudy"
     },
     {
@@ -138,14 +121,14 @@
       "startTime": "2027-01-02T06:00:00-05:00",
       "isDaytime": true,
       "temperature": 35,
-      "shortForecast": "Partly Sunny"
+      "shortForecast": "Slight Chance Light Snow"
     },
     {
       "name": "Saturday Night",
       "startTime": "2027-01-02T18:00:00-05:00",
       "isDaytime": false,
       "temperature": 19,
-      "shortForecast": "Partly Cloudy"
+      "shortForecast": "Slight Chance Light Snow then Partly Cloudy"
     },
     {
       "name": "Sunday",
@@ -158,14 +141,28 @@
       "name": "Sunday Night",
       "startTime": "2027-01-03T18:00:00-05:00",
       "isDaytime": false,
-      "temperature": 19,
-      "shortForecast": "Partly Cloudy"
+      "temperature": 18,
+      "shortForecast": "Mostly Clear"
     },
     {
       "name": "Monday",
       "startTime": "2027-01-04T06:00:00-05:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 34,
+      "shortForecast": "Sunny"
+    },
+    {
+      "name": "Monday Night",
+      "startTime": "2027-01-04T18:00:00-05:00",
+      "isDaytime": false,
+      "temperature": 20,
+      "shortForecast": "Mostly Clear"
+    },
+    {
+      "name": "Tuesday",
+      "startTime": "2027-01-05T06:00:00-05:00",
+      "isDaytime": true,
+      "temperature": 39,
       "shortForecast": "Mostly Sunny"
     }
   ]
